@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Credentials and keys
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+*credentials*.json
+*secret*
+
+# Dependency folders
+node_modules/
+vendor/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
