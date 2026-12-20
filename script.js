@@ -9,7 +9,9 @@
       });
     }, { threshold: 0.25 });
 
-    sections.forEach((section) => observer.observe(section));
+    function startScrollReveal() {
+      sections.forEach((section) => observer.observe(section));
+    }
 
     // 2. Interactive speech bubbles on click & hover
     const dialogue = {
@@ -134,7 +136,7 @@
     }
 
     document.addEventListener('click', (e) => {
-      if (e.target.closest('button') || e.target.isContentEditable) return;
+      if (e.target.closest('button, a') || e.target.isContentEditable) return;
       spawnBurst(e.clientX, e.clientY);
     });
 
@@ -200,3 +202,20 @@
 
     syncMotionUI();
     animate();
+
+    // 4. Running Mojo loading screen
+    const loader = document.getElementById('loader');
+    document.body.classList.add('loader-active');
+
+    function revealPage() {
+      if (!loader) return;
+      loader.classList.add('is-hidden');
+      document.body.classList.remove('loader-active');
+      startScrollReveal();
+      window.setTimeout(() => {
+        if (loader.parentNode) loader.parentNode.removeChild(loader);
+      }, 420);
+    }
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.setTimeout(revealPage, prefersReducedMotion ? 300 : 2500);

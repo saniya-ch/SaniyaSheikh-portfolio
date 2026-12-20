@@ -11,6 +11,55 @@
 </head>
 <body>
 
+  <!-- Running Mojo loading screen -->
+  <div id="loader" class="loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <svg class="loader-mojo" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Speed lines -->
+      <g class="loader-speed-lines" stroke="#d63d78" stroke-width="4" stroke-linecap="round">
+        <line x1="8" y1="56" x2="44" y2="56" />
+        <line x1="0" y1="78" x2="32" y2="78" />
+        <line x1="12" y1="100" x2="46" y2="100" />
+      </g>
+      <g class="loader-mojo-runner">
+        <!-- Billowing cape -->
+        <path d="M96 62 C68 54 44 30 18 28 C36 40 36 52 18 58 C42 66 38 82 14 88 C44 92 56 104 38 116 C70 112 92 104 110 88 Z" fill="#6b52a8" stroke="#141414" stroke-width="3" stroke-linejoin="round" />
+        <!-- Back leg -->
+        <g class="loader-leg loader-leg-back">
+          <path d="M92 96 L78 126 L66 130 L70 138 L88 134 L100 104 Z" fill="#ffffff" stroke="#141414" stroke-width="2.5" stroke-linejoin="round" />
+        </g>
+        <!-- Front leg -->
+        <g class="loader-leg loader-leg-front">
+          <path d="M112 96 L126 124 L140 128 L136 136 L118 132 L104 104 Z" fill="#ffffff" stroke="#141414" stroke-width="2.5" stroke-linejoin="round" />
+        </g>
+        <!-- Tunic and belt -->
+        <path d="M86 62 L126 62 L122 100 L90 100 Z" fill="#1c7ec7" stroke="#141414" stroke-width="2.8" stroke-linejoin="round" />
+        <rect x="92" y="84" width="28" height="6" fill="#ffffff" stroke="#141414" stroke-width="2" />
+        <!-- Arms and gloves -->
+        <path d="M88 68 L68 82 L72 90 L92 80 Z" fill="#1b181f" stroke="#141414" stroke-width="2.5" stroke-linejoin="round" />
+        <path d="M124 68 L144 82 L140 90 L120 80 Z" fill="#1b181f" stroke="#141414" stroke-width="2.5" stroke-linejoin="round" />
+        <circle cx="68" cy="86" r="7" fill="#ffffff" stroke="#141414" stroke-width="2" />
+        <circle cx="144" cy="86" r="7" fill="#ffffff" stroke="#141414" stroke-width="2" />
+        <!-- Ears and face -->
+        <circle cx="78" cy="48" r="8" fill="#a8d143" stroke="#141414" stroke-width="2.5" />
+        <circle cx="134" cy="48" r="8" fill="#a8d143" stroke="#141414" stroke-width="2.5" />
+        <path d="M84 44 C84 30 128 30 128 44 C130 66 122 76 106 76 C90 76 82 66 84 44 Z" fill="#a8d143" stroke="#141414" stroke-width="2.8" />
+        <ellipse cx="97" cy="50" rx="5" ry="7" fill="#f7d6e0" stroke="#141414" stroke-width="1.8" />
+        <ellipse cx="115" cy="50" rx="5" ry="7" fill="#f7d6e0" stroke="#141414" stroke-width="1.8" />
+        <ellipse cx="98" cy="51" rx="1.8" ry="3.5" fill="#141414" />
+        <ellipse cx="114" cy="51" rx="1.8" ry="3.5" fill="#141414" />
+        <path d="M90 42 L106 48 L122 42" stroke="#141414" stroke-width="2.6" stroke-linecap="round" fill="none" />
+        <!-- Striped brain helmet -->
+        <path d="M82 40 C80 8 132 8 130 40 Z" fill="#ffffff" stroke="#141414" stroke-width="2.8" stroke-linejoin="round" />
+        <path d="M88 36 C88 16 126 16 126 36" stroke="#6b52a8" stroke-width="2.6" fill="none" />
+        <path d="M96 36 C96 20 118 20 118 36" stroke="#6b52a8" stroke-width="2.6" fill="none" />
+        <path d="M107 11 L107 36" stroke="#6b52a8" stroke-width="2.6" />
+        <path d="M81 36 L106 30 L131 36 L130 44 L82 44 Z" fill="#9fb6c9" stroke="#141414" stroke-width="2.4" stroke-linejoin="round" />
+      </g>
+    </svg>
+    <p class="loader-text">Loading portfolio…</p>
+    <div class="loader-bar"><span class="loader-bar-fill"></span></div>
+  </div>
+
   <!-- Background Glitter & Sparkle Canvas -->
   <canvas id="ambient-canvas"></canvas>
 
@@ -294,10 +343,18 @@
     <footer class="editorial-footer">
       <p class="footer-label">Connect · Click any pill to edit</p>
       <div class="links-row">
-        <span class="link-placeholder" contenteditable="true" spellcheck="false">[Add Email]</span>
-        <span class="link-placeholder" contenteditable="true" spellcheck="false">[Add GitHub Link]</span>
-        <span class="link-placeholder" contenteditable="true" spellcheck="false">[Add LinkedIn Link]</span>
-        <span class="link-placeholder" contenteditable="true" spellcheck="false">[Add Duolingo Link]</span>
+        <a class="link-placeholder" href="mailto:whysaniya22@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email" title="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:block"><rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="#8f3558" stroke-width="1.8" /><path d="M3 6.5l9 6.5 9-6.5" stroke="#8f3558" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </a>
+        <a class="link-placeholder" href="https://github.com/saniya-ch" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#8f3558" aria-hidden="true" style="display:block"><path d="M12 .5C5.37.5 0 5.78 0 12.43c0 5.24 3.438 9.69 8.207 11.265.6.11.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.42-1.305.762-1.605-2.665-.303-5.467-1.333-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 3.003-.404c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.652.242 2.873.118 3.176.77.84 1.233 1.91 1.233 3.22 0 4.61-2.807 5.625-5.48 5.922.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .32.216.694.825.576C20.565 22.092 24 17.635 24 12.43 24 5.78 18.627.5 12 .5z" /></svg>
+        </a>
+        <a class="link-placeholder" href="https://www.linkedin.com/in/saniya-sheikh-983a882a2?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#8f3558" aria-hidden="true" style="display:block"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.53v16.94c0 .85.69 1.53 1.55 1.53h16.9c.86 0 1.55-.68 1.55-1.53V3.53c0-.85-.69-1.53-1.55-1.53zM7.93 18.75H4.98V9.2h2.95v9.55zM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42zm12.3 10.85h-2.94v-4.65c0-1.11-.02-2.53-1.54-2.53-1.55 0-1.79 1.2-1.79 2.45v4.73H9.54V9.2h2.83v1.3h.04c.39-.74 1.35-1.53 2.78-1.53 2.97 0 3.52 1.95 3.52 4.49v5.29z" /></svg>
+        </a>
+        <a class="link-placeholder" href="https://www.duolingo.com/profile/SaniyaShei121638?via=share_profile_link" target="_blank" rel="noopener noreferrer" aria-label="Duolingo" title="Duolingo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:block"><path d="M5 6.5L3 2.8l4.2 2.1A9.6 9.6 0 0 1 12 3.9c1.8 0 3.4.4 4.8 1L21 2.8l-2 3.7c1.4 1.7 2.3 3.9 2.3 6.3 0 4.7-4.2 8.2-9.3 8.2S2.7 17.5 2.7 12.8c0-2.4.9-4.6 2.3-6.3z" fill="#58cc02" stroke="#141414" stroke-width="1.3" stroke-linejoin="round" /><circle cx="9" cy="11" r="2.6" fill="#ffffff" /><circle cx="15" cy="11" r="2.6" fill="#ffffff" /><circle cx="9.3" cy="11.2" r="1.1" fill="#141414" /><circle cx="14.7" cy="11.2" r="1.1" fill="#141414" /><path d="M9.6 15.4L12 17.6l2.4-2.2c-.7.5-1.5.7-2.4.7s-1.7-.2-2.4-.7z" fill="#ffb020" stroke="#141414" stroke-width="0.8" stroke-linejoin="round" /></svg>
+        </a>
       </div>
 
       <!-- Mojo Jojo Hovering Over the City Skyline -->
